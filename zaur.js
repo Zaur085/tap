@@ -1,9 +1,17 @@
-function capitalizeWords(cumle) {
-  return cumle
-    .split(' ')
-    .map(soz => soz.charAt(0).toUpperCase() + soz.slice(1))
-    .join(' ');
+unction capitalizeWords(text) {
+  var sozler = text.split(" ");
+  var netice = "";
+
+  for (var i = 0; i < sozler.length; i++) {
+    var soz = sozler[i];
+
+    if (soz.length > 0) {
+      netice += soz[0].toUpperCase() + soz.slice(1) + " ";
+    }
+  }
+
+  return netice.trim();
 }
 
-// İstifadəsi:
-console.log(capitalizeWords('hello my name is harry'));
+// test
+console.log(capitalizeWords("hello my name is harry"));
